@@ -1,18 +1,18 @@
-# Contoso Sales Analysis -SQL
-## Overview
+# 📊Contoso Sales Analysis -SQL
+## 🔍Overview
 Analysis of customer behaviour, retention, and lifetime value for an e-commerce company to improve customer retention and maximize revenue.
-## Business Questions
+## ❓Business Questions
 1. **Customer Segmentation** Who are our most valuable customers? 
 2. **Cohort Analysis:** How do different customers groups generate revenue?
 3. **Customer Retention** Which customers haven't purchased a product recently?
 
-## Analysis Approach
+## 🛠️Analysis Approach
 ### 1. Customer Segmentation Analysis
 - CAtegorized customers based on total lifetime value(ltv)
 - Assigned customers to High, Mid, and Low-value segments
 - Calculated key metrics: total revenue
 
-Query:[Customer_Segmentation](queries/1_customer_segmentation.sql)
+💻Query:[Customer_Segmentation](queries/1_customer_segmentation.sql)
 
 **Key Findings:** 
 - High value segment(25% of customers) drives 66% of revenue($135.4M)
@@ -29,7 +29,7 @@ Query:[Customer_Segmentation](queries/1_customer_segmentation.sql)
 - Cohorts were grouped by year of first purchase
 - Analyzed customer retention at a cohort level
 
-Query:[Cohort_Analysis](queries/2_cohort_analysis.sql)
+💻Query:[Cohort_Analysis](queries/2_cohort_analysis.sql)
 
 **Key Findings:**
 - Revenue per customer shows an alarming decreasing trend over time 
@@ -47,9 +47,9 @@ Query:[Cohort_Analysis](queries/2_cohort_analysis.sql)
 - Analyze last purchase patterns
 - Calculated customer-specific metrics
 
-Query:[Customer_Retention](queries/3_Customer_retention.sql)
+💻Query:[Customer_Retention](queries/3_Customer_retention.sql)
 
- **Key Findings:**
+ 📈Key Findings:**
 - Cohort churn stabilizes at ~90% after 2-3 years, indicating a predictable long-term retention pattern.
 - Retention rates are consistently low(8-10%) across all cohorts, suggesting retention issues are systemic rather than specific to certain years.
 - Newer cohorts (2022-2023) show similar churn trajectories, signaling that without intervention, future cohorts will follow the same pattern.
@@ -61,4 +61,4 @@ Query:[Customer_Retention](queries/3_Customer_retention.sql)
 
 ## Technical Details
 - **Database:** PostgreSQL
-- **Analysis Tools:** PostgreSQL, Debeaver.
+- **💼Analysis Tools:** PostgreSQL, Debeaver, SQL
