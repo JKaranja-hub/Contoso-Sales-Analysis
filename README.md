@@ -14,7 +14,7 @@ Analysis of customer behaviour, retention, and lifetime value for an e-commerce 
 
 💻Query:[Customer_Segmentation](queries/1_customer_segmentation.sql)
 
-**Key Findings:** 
+**📈Key Findings:** 
 - High value segment(25% of customers) drives 66% of revenue($135.4M)
 - Mid-value segment (50% of customers) generates 32% of the revenue ($66.6M)
 - Low-value segment (25% of customers) accounts for 2% of revenue ($4.3M)
@@ -31,7 +31,7 @@ Analysis of customer behaviour, retention, and lifetime value for an e-commerce 
 
 💻Query:[Cohort_Analysis](queries/2_cohort_analysis.sql)
 
-**Key Findings:**
+**📈Key Findings:**
 - Revenue per customer shows an alarming decreasing trend over time 
   - 2022-2024 cohorts are consistently performing worse than earlier cohorts
   - NOTE: Although net revenue is increasing, this is likely due to a larger customer base, which is not reflective of customer value
@@ -49,7 +49,7 @@ Analysis of customer behaviour, retention, and lifetime value for an e-commerce 
 
 💻Query:[Customer_Retention](queries/3_Customer_retention.sql)
 
- 📈Key Findings:**
+ **📈Key Findings:**
 - Cohort churn stabilizes at ~90% after 2-3 years, indicating a predictable long-term retention pattern.
 - Retention rates are consistently low(8-10%) across all cohorts, suggesting retention issues are systemic rather than specific to certain years.
 - Newer cohorts (2022-2023) show similar churn trajectories, signaling that without intervention, future cohorts will follow the same pattern.
