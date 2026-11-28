@@ -12,7 +12,7 @@ Analysis of customer behaviour, retention, and lifetime value for an e-commerce 
 - Assigned customers to High, Mid, and Low-value segments
 - Calculated key metrics: total revenue
 
-Query:[Customer Segmentation](queries/1_customer_segmentation.sql)
+Query:[Customer_Segmentation](queries/1_customer_segmentation.sql)
 
 **Key Findings:** 
 - High value segment(25% of customers) drives 66% of revenue($135.4M)
@@ -29,7 +29,7 @@ Query:[Customer Segmentation](queries/1_customer_segmentation.sql)
 - Cohorts were grouped by year of first purchase
 - Analyzed customer retention at a cohort level
 
-Query:[Cohort Analysis](queries/2_cohort_analysis.sql)
+Query:[Cohort_Analysis](queries/2_cohort_analysis.sql)
 
 **Key Findings:**
 - Revenue per customer shows an alarming decreasing trend over time 
@@ -47,7 +47,7 @@ Query:[Cohort Analysis](queries/2_cohort_analysis.sql)
 - Analyze last purchase patterns
 - Calculated customer-specific metrics
 
-Query:[Customer Retention](queries/3_Customer_retention.sql)
+Query:[Customer_Retention](queries/3_Customer_retention.sql)
 
  **Key Findings:**
 - Cohort churn stabilizes at ~90% after 2-3 years, indicating a predictable long-term retention pattern.
