@@ -47,7 +47,7 @@ Query:[Cohort Analysis](queries/2_cohort_analysis.sql)
 - Analyze last purchase patterns
 - Calculated customer-specific metrics
 
-Query:[Customer Retention](queries\3_Customer_retention.sql)
+Query:[Customer Retention](queries/3_Customer_retention.sql)
 
  **Key Findings:**
 - Cohort churn stabilizes at ~90% after 2-3 years, indicating a predictable long-term retention pattern.
